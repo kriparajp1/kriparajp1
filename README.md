@@ -3,7 +3,7 @@
 <div align="center">
   <img src="https://i.postimg.cc/2Schy8KY/20240112-112627.jpg" alt="Kripa Raj" style="width: 160px; height: 160px; border-radius: 50%; border: 4px solid #0284c7; object-fit: cover;" />
 
-  ### 🚀 Full Stack Developer | MERN Specialist | CTO @SynxZap
+  ### 🚀 Full Stack Developer | MERN Specialist | Lead Software Engineer @Synx
   
   [![GitHub](https://img.shields.io/badge/GitHub-181717.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kriparajp1)
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/kriparajp)
@@ -19,10 +19,10 @@
 
 ## 👨‍💻 About Me
 
-I'm a dedicated **Full Stack Developer** and **CTO at SynxZap Automation Pvt Ltd**, specializing in the MERN (MongoDB, Express.js, React, Node.js) stack. With a strong foundation in both frontend and backend development, I'm passionate about creating seamless digital experiences and leading tech innovation.
+I'm a dedicated **Full Stack Developer** and **Lead Software Engineer at SynxZap Automation Pvt Ltd**, specializing in the MERN (MongoDB, Express.js, React, Node.js) stack. With a strong foundation in both frontend and backend development, I'm passionate about creating seamless digital experiences and leading tech innovation.
 
 ### Current Role
-**Chief Technology Officer @ SynxZap Automation Pvt Ltd**
+**Lead Software Developer @ Synx Automation Pvt Ltd**
 - Leading technical strategy and architecture decisions
 - Building scalable web applications and APIs
 - Managing cloud infrastructure and DevOps operations
@@ -30,7 +30,7 @@ I'm a dedicated **Full Stack Developer** and **CTO at SynxZap Automation Pvt Ltd
 - Overseeing product roadmap and technology stack
 
 ### Key Highlights
-- ⚡ CTO with 2+ years of full-stack development experience
+- ⚡  2+ years of full-stack development experience
 - 💡 Specialized in MERN stack and enterprise application architecture
 - 🔧 Strong understanding of DevOps, Cloud Infrastructure & System Design
 - 📱 Expert in responsive design and performance optimization
